@@ -605783,3 +605783,457 @@ error: symbol limit exceeded (405)
 [2026-12-07 13:59:37 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
 ValueError: connection limit exceeded
 error: symbol limit exceeded (405)
+[2026-12-07 14:00:08 EST] [INFO] --- Component Check ---
+[2026-12-07 14:00:08 EST] [INFO] ✅ us-bot: OK — mino        5230  0.0  0.2 320092 23160 ?        Ssl  Sep06  16:59 /usr/bin/pyth
+[2026-12-07 14:00:08 EST] [INFO] ✅ us-poller: OK — 1415538
+[2026-12-07 14:00:08 EST] [INFO] ❌ us-alpaca-ws: FAIL — inactive
+[2026-12-07 14:00:08 EST] [INFO] ✅ alpaca-api: OK — {
+[2026-12-07 14:00:08 EST] [INFO] ❌ Alpaca API: AUTH_FAIL (524.8ms)
+[2026-12-07 14:00:08 EST] [INFO] --- Tracked Files ---
+[2026-12-07 14:00:08 EST] [INFO] ⚠️ Missing: order_history, config
+[2026-12-07 14:00:08 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:00:08 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:00:08 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:00:08 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:00:40 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:00:40 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:00:40 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:00:40 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:01:11 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:01:11 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:01:11 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:01:11 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:01:42 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:01:42 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:01:42 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:01:42 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:02:13 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:02:13 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:02:13 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:02:13 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:02:44 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:02:44 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:02:44 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:02:44 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:03:16 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:03:16 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:03:16 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:03:16 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:03:47 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:03:47 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:03:47 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:03:47 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:04:18 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:04:18 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:04:18 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:04:18 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:04:49 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:04:49 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:04:49 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:04:49 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:05:21 EST] [INFO] --- Component Check ---
+[2026-12-07 14:05:21 EST] [INFO] ✅ us-bot: OK — mino        5230  0.0  0.2 320092 23160 ?        Ssl  Sep06  16:59 /usr/bin/pyth
+[2026-12-07 14:05:21 EST] [INFO] ✅ us-poller: OK — 1416050
+[2026-12-07 14:05:21 EST] [INFO] ❌ us-alpaca-ws: FAIL — inactive
+[2026-12-07 14:05:21 EST] [INFO] ✅ alpaca-api: OK — {
+[2026-12-07 14:05:21 EST] [INFO] ❌ Alpaca API: AUTH_FAIL (572.4ms)
+[2026-12-07 14:05:21 EST] [INFO] --- Tracked Files ---
+[2026-12-07 14:05:21 EST] [INFO] ⚠️ Missing: order_history, config
+[2026-12-07 14:05:21 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:05:21 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:05:21 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:05:21 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:05:52 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:05:52 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:05:52 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:05:52 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:06:23 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:06:23 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:06:23 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:06:23 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:06:55 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:06:55 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:06:55 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:06:55 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:07:26 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:07:26 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:07:26 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:07:26 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:07:57 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:07:57 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:07:57 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:07:57 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:08:29 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:08:29 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:08:29 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:08:29 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:09:01 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:09:01 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:09:01 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:09:01 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:09:32 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:09:32 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:09:32 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:09:32 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:10:03 EST] [INFO] --- Component Check ---
+[2026-12-07 14:10:03 EST] [INFO] ✅ us-bot: OK — mino        5230  0.0  0.2 320092 23160 ?        Ssl  Sep06  16:59 /usr/bin/pyth
+[2026-12-07 14:10:03 EST] [INFO] ✅ us-poller: OK — 1416431
+[2026-12-07 14:10:03 EST] [INFO] ❌ us-alpaca-ws: FAIL — inactive
+[2026-12-07 14:10:03 EST] [INFO] ✅ alpaca-api: OK — {
+[2026-12-07 14:10:03 EST] [INFO] ❌ Alpaca API: AUTH_FAIL (565.5ms)
+[2026-12-07 14:10:03 EST] [INFO] --- Tracked Files ---
+[2026-12-07 14:10:03 EST] [INFO] ⚠️ Missing: order_history, config
+[2026-12-07 14:10:03 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:10:03 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:10:03 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:10:03 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:10:34 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:10:34 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:10:34 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:10:34 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:11:06 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:11:06 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:11:06 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:11:06 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:11:37 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:11:37 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:11:37 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:11:37 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:12:08 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:12:08 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:12:08 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:12:08 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:12:40 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:12:40 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:12:40 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:12:40 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:13:11 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:13:11 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:13:11 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:13:11 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:13:42 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:13:42 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:13:42 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:13:42 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:14:13 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:14:13 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:14:13 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:14:13 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:14:44 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:14:44 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:14:44 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:14:44 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:15:16 EST] [INFO] --- Component Check ---
+[2026-12-07 14:15:16 EST] [INFO] ✅ us-bot: OK — mino        5230  0.0  0.2 320092 23160 ?        Ssl  Sep06  16:59 /usr/bin/pyth
+[2026-12-07 14:15:16 EST] [INFO] ✅ us-poller: OK — 1416859
+[2026-12-07 14:15:16 EST] [INFO] ❌ us-alpaca-ws: FAIL — inactive
+[2026-12-07 14:15:16 EST] [INFO] ✅ alpaca-api: OK — {
+[2026-12-07 14:15:16 EST] [INFO] ❌ Alpaca API: AUTH_FAIL (559.3ms)
+[2026-12-07 14:15:16 EST] [INFO] --- Tracked Files ---
+[2026-12-07 14:15:16 EST] [INFO] ⚠️ Missing: order_history, config
+[2026-12-07 14:15:16 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:15:16 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:15:16 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:15:16 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:15:47 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:15:47 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:15:47 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:15:47 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:16:18 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:16:18 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:16:18 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:16:18 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:16:50 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:16:50 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:16:50 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:16:50 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:17:21 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:17:21 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:17:21 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:17:21 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:17:52 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:17:52 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:17:52 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:17:52 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:18:23 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:18:23 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:18:23 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:18:23 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:18:55 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:18:55 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:18:55 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:18:55 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:19:26 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:19:26 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:19:26 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:19:26 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:19:57 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:19:57 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:19:57 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:19:57 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:20:28 EST] [INFO] --- Component Check ---
+[2026-12-07 14:20:28 EST] [INFO] ✅ us-bot: OK — mino        5230  0.0  0.2 320092 23160 ?        Ssl  Sep06  16:59 /usr/bin/pyth
+[2026-12-07 14:20:28 EST] [INFO] ✅ us-poller: OK — 1417378
+[2026-12-07 14:20:28 EST] [INFO] ❌ us-alpaca-ws: FAIL — inactive
+[2026-12-07 14:20:28 EST] [INFO] ✅ alpaca-api: OK — {
+[2026-12-07 14:20:28 EST] [INFO] ❌ Alpaca API: AUTH_FAIL (524.9ms)
+[2026-12-07 14:20:28 EST] [INFO] --- Tracked Files ---
+[2026-12-07 14:20:28 EST] [INFO] ⚠️ Missing: order_history, config
+[2026-12-07 14:20:28 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:20:28 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:20:28 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:20:28 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:21:00 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:21:00 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:21:00 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:21:00 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:21:31 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:21:31 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:21:31 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:21:31 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:22:02 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:22:02 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:22:02 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:22:02 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:22:33 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:22:33 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:22:33 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:22:33 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:23:05 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:23:05 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:23:05 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:23:05 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:23:36 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:23:36 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:23:36 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:23:36 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:24:07 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:24:07 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:24:07 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:24:07 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:24:38 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:24:38 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:24:39 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:24:39 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:25:10 EST] [INFO] --- Component Check ---
+[2026-12-07 14:25:10 EST] [INFO] ✅ us-bot: OK — mino        5230  0.0  0.2 320092 23160 ?        Ssl  Sep06  16:59 /usr/bin/pyth
+[2026-12-07 14:25:10 EST] [INFO] ✅ us-poller: OK — 1417760
+[2026-12-07 14:25:10 EST] [INFO] ❌ us-alpaca-ws: FAIL — inactive
+[2026-12-07 14:25:10 EST] [INFO] ✅ alpaca-api: OK — {
+[2026-12-07 14:25:10 EST] [INFO] ❌ Alpaca API: AUTH_FAIL (542.1ms)
+[2026-12-07 14:25:10 EST] [INFO] --- Tracked Files ---
+[2026-12-07 14:25:10 EST] [INFO] ⚠️ Missing: order_history, config
+[2026-12-07 14:25:10 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:25:10 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:25:10 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:25:10 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:25:41 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:25:41 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:25:41 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:25:41 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:26:12 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:26:12 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:26:12 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:26:12 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:26:43 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:26:43 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:26:43 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:26:43 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:27:15 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:27:15 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:27:15 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:27:15 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:27:46 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:27:46 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:27:46 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:27:46 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:28:17 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:28:17 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:28:17 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:28:17 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:28:48 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:28:48 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:28:48 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:28:48 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:29:19 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:29:19 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:29:19 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:29:19 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
+[2026-12-07 14:29:51 EST] [ALERT] CRITICAL: us-alpaca-ws is FAIL
+[2026-12-07 14:29:51 EST] [ALERT] CRITICAL: Alpaca API AUTH_FAIL
+[2026-12-07 14:29:51 EST] [ALERT] LOG ALERT [poller.log]: 2026-10-07 22:55:06,374 [ERROR] tg_send failed (attempt 1/3): 401 Client Error: Unauthorized for url: https://api.telegram.org/bot8901913717:AAFLFkYrsn3tcLIwyVBOoO3rN6j2C8hMnn4/sendMessage
+2026-10-07 
+[2026-12-07 14:29:51 EST] [ALERT] LOG ALERT [ws.log]: raise ValueError(msg[0].get("msg", "auth failed"))
+ValueError: connection limit exceeded
+error: symbol limit exceeded (405)
