@@ -1,23 +1,23 @@
 {
-  "regime": "DEFENSIVE",
+  "regime": "NEUTRAL",
   "params": {
-    "strategy": "Conservative",
-    "max_positions": 2,
-    "position_pct": 0.2,
-    "alt_position_pct": 0.2,
-    "target_pct": 0.015,
-    "trail_trigger": 0.015,
-    "trail_stop": 0.02,
-    "hard_stop": 0.04,
-    "time_stop_mins": 20,
-    "time_stop_pct": 0.005,
-    "midscreen": false
+    "strategy": "Standard",
+    "max_positions": 3,
+    "position_pct": 0.3,
+    "alt_position_pct": 0.3,
+    "target_pct": 0.02,
+    "trail_trigger": 0.02,
+    "trail_stop": 0.03,
+    "hard_stop": 0.05,
+    "time_stop_mins": 30,
+    "time_stop_pct": 0.01,
+    "midscreen": true
   },
-  "reason": "SPY +1.7% over 5 days, VIX 20.5 (elevated fear), 36% sector breadth",
-  "spy_5d_change": 1.73,
-  "spy_10d_change": -1.45,
-  "vix": 20.5,
-  "sector_breadth": 36.4,
-  "top_sectors": "Technology (5.6%), Utilities (1.6%), Real Estate (1.3%)",
-  "classified_at": "2026-12-17T21:35:06.113335"
+  "reason": "SPY +2.0% over 5 days, VIX 20.4 (moderate), 55% sector breadth",
+  "spy_5d_change": 1.96,
+  "spy_10d_change": -1.23,
+  "vix": 20.38,
+  "sector_breadth": 54.5,
+  "top_sectors": "Technology (6.0%), Utilities (2.2%), Real Estate (1.5%)",
+  "classified_at": "2026-12-18T00:30:19.169778"
 }
