@@ -639,7 +639,7 @@ def run_premarket_screen(max_stocks: int = None, top_n: int = 10, regime: str = 
         List of top picks sorted by score.
     """
     now = datetime.now(ET)
-    log.info(f"Starting AFTER-MARKET screen at {now.strftime('%H:%M')} ET with regime: {regime}")
+    log.info(f"Starting PRE-MARKET screen at {now.strftime('%H:%M')} ET with regime: {regime}")
     
     # Get Sharia universe
     universe = get_sharia_universe()
@@ -656,15 +656,16 @@ def run_premarket_screen(max_stocks: int = None, top_n: int = 10, regime: str = 
     
     log.info(f"Screening {len(screen_universe)} stocks with Twelve Data batch API...")
     
-    # Fetch all data in batches — hard timeout 90s to avoid hanging
+    # Fetch all data in batches — hard timeout 300s to allow completion
+    # Twelve Data free tier: 8 credits/minute, batch size 8 = ~25 batches × 8s = ~200s
     premarket_data = {}
     try:
         with ThreadPoolExecutor(max_workers=1) as executor:
             future = executor.submit(get_premarket_data_twelve_data_batch, screen_universe)
-            premarket_data = future.result(timeout=90)
+            premarket_data = future.result(timeout=300)
         log.info(f"Twelve Data batch returned {len(premarket_data)} results")
     except FutureTimeoutError:
-        log.warning("Twelve Data batch timed out after 90s — falling back to Alpaca IEX")
+        log.warning("Twelve Data batch timed out after 300s — falling back to Alpaca IEX")
     except Exception as e:
         log.warning(f"Twelve Data batch failed: {e}")
     
