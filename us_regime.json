@@ -1,18 +1,23 @@
 {
-  "regime": "NEUTRAL",
+  "regime": "TRENDING",
   "params": {
-    "strategy": "Standard",
+    "strategy": "Aggressive",
     "max_positions": 3,
-    "position_pct": 0.3,
-    "alt_position_pct": 0.3,
-    "target_pct": 0.02,
-    "trail_trigger": 0.02,
+    "position_pct": 0.4,
+    "alt_position_pct": 0.25,
+    "target_pct": 0.025,
+    "trail_trigger": 0.025,
     "trail_stop": 0.03,
     "hard_stop": 0.05,
     "time_stop_mins": 30,
     "time_stop_pct": 0.01,
     "midscreen": true
   },
-  "reason": "Default \u2014 no data available.",
-  "classified_at": "2026-12-22T19:35:32.601385"
+  "reason": "SPY +4.8% over 5 days, VIX 17.5 (low fear), 100% sector breadth",
+  "spy_5d_change": 4.79,
+  "spy_10d_change": 0.66,
+  "vix": 17.54,
+  "sector_breadth": 100.0,
+  "top_sectors": "Energy (8.1%), Communication Services (6.8%), Technology (5.1%)",
+  "classified_at": "2026-12-22T21:35:06.890730"
 }
