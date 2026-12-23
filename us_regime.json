@@ -1,23 +1,23 @@
 {
-  "regime": "DEFENSIVE",
+  "regime": "TRENDING",
   "params": {
-    "strategy": "Conservative",
-    "max_positions": 2,
-    "position_pct": 0.2,
-    "alt_position_pct": 0.2,
-    "target_pct": 0.015,
-    "trail_trigger": 0.015,
-    "trail_stop": 0.02,
-    "hard_stop": 0.04,
-    "time_stop_mins": 20,
-    "time_stop_pct": 0.005,
-    "midscreen": false
+    "strategy": "Aggressive",
+    "max_positions": 3,
+    "position_pct": 0.4,
+    "alt_position_pct": 0.25,
+    "target_pct": 0.025,
+    "trail_trigger": 0.025,
+    "trail_stop": 0.03,
+    "hard_stop": 0.05,
+    "time_stop_mins": 30,
+    "time_stop_pct": 0.01,
+    "midscreen": true
   },
-  "reason": "SPY +nan% over 5 days, VIX 17.2 (elevated fear), 0% sector breadth",
-  "spy_5d_change": NaN,
-  "spy_10d_change": NaN,
-  "vix": 17.23,
-  "sector_breadth": 0.0,
-  "top_sectors": "Communication Services (nan%), Consumer Discretionary (nan%), Consumer Staples (nan%)",
-  "classified_at": "2026-12-23T17:20:21.037380"
+  "reason": "SPY +5.3% over 5 days, VIX 16.7 (low fear), 100% sector breadth",
+  "spy_5d_change": 5.28,
+  "spy_10d_change": 1.12,
+  "vix": 16.73,
+  "sector_breadth": 100.0,
+  "top_sectors": "Energy (8.2%), Communication Services (7.6%), Technology (5.7%)",
+  "classified_at": "2026-12-23T18:05:06.265327"
 }
