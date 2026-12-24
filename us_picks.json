@@ -1,18 +1,623 @@
 {
-  "date": "2026-12-23",
-  "time": "09:24:01",
+  "date": "2026-12-24",
+  "time": "09:24:17",
   "timezone": "America/New_York",
   "mode": "premarket",
   "regime": "TRENDING",
   "universe_size": 194,
-  "screened_count": 29,
-  "picks": [],
-  "last_midscreen": "13:35:58",
-  "midscreen_count": 0,
-  "validation": {
-    "valid_count": 0,
-    "removed_count": 0,
-    "removed_symbols": [],
-    "new_count": 0
-  }
+  "screened_count": 34,
+  "picks": [
+    {
+      "symbol": "AAPL",
+      "score": 25.1,
+      "price": 342.43,
+      "entry_low": 334.71,
+      "entry_high": 352.7,
+      "gap_pct": 0.26,
+      "volume_premarket": 24380300,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 341.54,
+        "open_today": 342.43,
+        "high_pm": 343.11,
+        "low_pm": 340.38
+      }
+    },
+    {
+      "symbol": "ABBV",
+      "score": 25.4,
+      "price": 290.74,
+      "entry_low": 282.41,
+      "entry_high": 299.46,
+      "gap_pct": 0.89,
+      "volume_premarket": 3644968,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 288.17,
+        "open_today": 290.74,
+        "high_pm": 292.65,
+        "low_pm": 289.45
+      }
+    },
+    {
+      "symbol": "ABT",
+      "score": 25.3,
+      "price": 106.77,
+      "entry_low": 103.86,
+      "entry_high": 109.97,
+      "gap_pct": 0.75,
+      "volume_premarket": 4130800,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 105.98,
+        "open_today": 106.77,
+        "high_pm": 107.38,
+        "low_pm": 106.49
+      }
+    },
+    {
+      "symbol": "ACN",
+      "score": 25.0,
+      "price": 223.89,
+      "entry_low": 219.28,
+      "entry_high": 230.61,
+      "gap_pct": 0.06,
+      "volume_premarket": 3293400,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 223.75,
+        "open_today": 223.89,
+        "high_pm": 227.21,
+        "low_pm": 222.03
+      }
+    },
+    {
+      "symbol": "ADBE",
+      "score": 25.0,
+      "price": 205.06,
+      "entry_low": 201.77,
+      "entry_high": 211.21,
+      "gap_pct": -0.4,
+      "volume_premarket": 3210400,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 205.89,
+        "open_today": 205.06,
+        "high_pm": 206.88,
+        "low_pm": 203.23
+      }
+    },
+    {
+      "symbol": "AEE",
+      "score": 25.3,
+      "price": 108.6,
+      "entry_low": 105.66,
+      "entry_high": 111.86,
+      "gap_pct": 0.72,
+      "volume_premarket": 1803900,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 107.82,
+        "open_today": 108.6,
+        "high_pm": 108.8,
+        "low_pm": 107.98
+      }
+    },
+    {
+      "symbol": "AEP",
+      "score": 25.2,
+      "price": 125.46,
+      "entry_low": 122.31,
+      "entry_high": 129.22,
+      "gap_pct": 0.52,
+      "volume_premarket": 3522300,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 124.81,
+        "open_today": 125.46,
+        "high_pm": 125.55,
+        "low_pm": 124.65
+      }
+    },
+    {
+      "symbol": "AES",
+      "score": 34.0,
+      "price": 15.04,
+      "entry_low": 14.74,
+      "entry_high": 15.49,
+      "gap_pct": 0.0,
+      "volume_premarket": 74496917,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 15.04,
+        "open_today": 15.04,
+        "high_pm": 15.05,
+        "low_pm": 15.03
+      }
+    },
+    {
+      "symbol": "CTVA",
+      "score": 29.9,
+      "price": 7.67,
+      "entry_low": 7.46,
+      "entry_high": 7.9,
+      "gap_pct": 0.79,
+      "volume_premarket": 17368015,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 7.61,
+        "open_today": 7.67,
+        "high_pm": 7.72,
+        "low_pm": 7.5
+      }
+    },
+    {
+      "symbol": "CVX",
+      "score": 25.0,
+      "price": 208.5,
+      "entry_low": 204.12,
+      "entry_high": 214.75,
+      "gap_pct": 0.1,
+      "volume_premarket": 4752500,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 208.29,
+        "open_today": 208.5,
+        "high_pm": 209.2,
+        "low_pm": 206.66
+      }
+    },
+    {
+      "symbol": "D",
+      "score": 45.3,
+      "price": 66.64,
+      "entry_low": 64.86,
+      "entry_high": 68.64,
+      "gap_pct": 0.7,
+      "volume_premarket": 6059600,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 66.18,
+        "open_today": 66.64,
+        "high_pm": 66.81,
+        "low_pm": 66.34
+      }
+    },
+    {
+      "symbol": "DDOG",
+      "score": 25.0,
+      "price": 195.2,
+      "entry_low": 192.52,
+      "entry_high": 201.06,
+      "gap_pct": -0.64,
+      "volume_premarket": 2119979,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 196.45,
+        "open_today": 195.2,
+        "high_pm": 197.26,
+        "low_pm": 193.37
+      }
+    },
+    {
+      "symbol": "DE",
+      "score": 25.5,
+      "price": 638.08,
+      "entry_low": 618.15,
+      "entry_high": 657.22,
+      "gap_pct": 1.16,
+      "volume_premarket": 586200,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 630.77,
+        "open_today": 638.08,
+        "high_pm": 639.5,
+        "low_pm": 626.8
+      }
+    },
+    {
+      "symbol": "DECK",
+      "score": 39.8,
+      "price": 75.37,
+      "entry_low": 73.74,
+      "entry_high": 77.63,
+      "gap_pct": 0.17,
+      "volume_premarket": 2354600,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 75.24,
+        "open_today": 75.37,
+        "high_pm": 75.7,
+        "low_pm": 74.86
+      }
+    },
+    {
+      "symbol": "DG",
+      "score": 25.0,
+      "price": 140.65,
+      "entry_low": 137.67,
+      "entry_high": 144.87,
+      "gap_pct": 0.12,
+      "volume_premarket": 2180700,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 140.48,
+        "open_today": 140.65,
+        "high_pm": 141.47,
+        "low_pm": 140.2
+      }
+    },
+    {
+      "symbol": "DHR",
+      "score": 25.0,
+      "price": 236.64,
+      "entry_low": 232.68,
+      "entry_high": 243.74,
+      "gap_pct": -0.33,
+      "volume_premarket": 2103400,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 237.43,
+        "open_today": 236.64,
+        "high_pm": 238.87,
+        "low_pm": 235.85
+      }
+    },
+    {
+      "symbol": "MAA",
+      "score": 25.6,
+      "price": 121.38,
+      "entry_low": 117.31,
+      "entry_high": 125.02,
+      "gap_pct": 1.4,
+      "volume_premarket": 885600,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 119.7,
+        "open_today": 121.38,
+        "high_pm": 121.38,
+        "low_pm": 119.48
+      }
+    },
+    {
+      "symbol": "MC",
+      "score": 51.8,
+      "price": 44.7,
+      "entry_low": 43.92,
+      "entry_high": 46.04,
+      "gap_pct": -0.27,
+      "volume_premarket": 1043299,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 44.82,
+        "open_today": 44.7,
+        "high_pm": 45.32,
+        "low_pm": 43.9
+      }
+    },
+    {
+      "symbol": "MCD",
+      "score": 25.1,
+      "price": 284.84,
+      "entry_low": 278.23,
+      "entry_high": 293.39,
+      "gap_pct": 0.33,
+      "volume_premarket": 2402700,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 283.91,
+        "open_today": 284.84,
+        "high_pm": 286.5,
+        "low_pm": 284.05
+      }
+    },
+    {
+      "symbol": "MDT",
+      "score": 29.1,
+      "price": 93.34,
+      "entry_low": 91.24,
+      "entry_high": 96.14,
+      "gap_pct": 0.26,
+      "volume_premarket": 5305200,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 93.1,
+        "open_today": 93.34,
+        "high_pm": 93.53,
+        "low_pm": 92.56
+      }
+    },
+    {
+      "symbol": "META",
+      "score": 25.0,
+      "price": 730.22,
+      "entry_low": 717.4,
+      "entry_high": 752.13,
+      "gap_pct": -0.25,
+      "volume_premarket": 8088818,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 732.04,
+        "open_today": 730.22,
+        "high_pm": 736.98,
+        "low_pm": 722.78
+      }
+    },
+    {
+      "symbol": "MOS",
+      "score": 39.9,
+      "price": 22.52,
+      "entry_low": 21.32,
+      "entry_high": 23.2,
+      "gap_pct": 3.49,
+      "volume_premarket": 10307600,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 21.76,
+        "open_today": 22.52,
+        "high_pm": 23.13,
+        "low_pm": 21.88
+      }
+    },
+    {
+      "symbol": "MPC",
+      "score": 25.0,
+      "price": 364.73,
+      "entry_low": 359.9,
+      "entry_high": 375.67,
+      "gap_pct": -0.68,
+      "volume_premarket": 1864100,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 367.24,
+        "open_today": 364.73,
+        "high_pm": 368.69,
+        "low_pm": 362.01
+      }
+    },
+    {
+      "symbol": "MRK",
+      "score": 25.5,
+      "price": 137.88,
+      "entry_low": 133.47,
+      "entry_high": 142.02,
+      "gap_pct": 1.24,
+      "volume_premarket": 9373600,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 136.19,
+        "open_today": 137.88,
+        "high_pm": 138.8,
+        "low_pm": 136.77
+      }
+    },
+    {
+      "symbol": "OXY",
+      "score": 53.8,
+      "price": 51.93,
+      "entry_low": 51.32,
+      "entry_high": 53.49,
+      "gap_pct": -0.84,
+      "volume_premarket": 4714100,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 52.37,
+        "open_today": 51.93,
+        "high_pm": 52.25,
+        "low_pm": 51.64
+      }
+    },
+    {
+      "symbol": "PANW",
+      "score": 25.3,
+      "price": 496.6,
+      "entry_low": 483.02,
+      "entry_high": 511.5,
+      "gap_pct": 0.75,
+      "volume_premarket": 3852826,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 492.88,
+        "open_today": 496.6,
+        "high_pm": 501.0,
+        "low_pm": 490.01
+      }
+    },
+    {
+      "symbol": "PEG",
+      "score": 40.4,
+      "price": 75.02,
+      "entry_low": 72.79,
+      "entry_high": 77.27,
+      "gap_pct": 1.0,
+      "volume_premarket": 4276400,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 74.28,
+        "open_today": 75.02,
+        "high_pm": 75.18,
+        "low_pm": 74.51
+      }
+    },
+    {
+      "symbol": "PEP",
+      "score": 25.1,
+      "price": 139.7,
+      "entry_low": 136.43,
+      "entry_high": 143.89,
+      "gap_pct": 0.35,
+      "volume_premarket": 4966700,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 139.21,
+        "open_today": 139.7,
+        "high_pm": 140.16,
+        "low_pm": 139.24
+      }
+    },
+    {
+      "symbol": "PFE",
+      "score": 41.1,
+      "price": 26.45,
+      "entry_low": 25.74,
+      "entry_high": 27.24,
+      "gap_pct": 0.69,
+      "volume_premarket": 35457400,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 26.27,
+        "open_today": 26.45,
+        "high_pm": 26.49,
+        "low_pm": 26.27
+      }
+    },
+    {
+      "symbol": "PG",
+      "score": 25.3,
+      "price": 175.13,
+      "entry_low": 170.46,
+      "entry_high": 180.38,
+      "gap_pct": 0.68,
+      "volume_premarket": 6759300,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 173.94,
+        "open_today": 175.13,
+        "high_pm": 175.66,
+        "low_pm": 174.79
+      }
+    },
+    {
+      "symbol": "PJT",
+      "score": 25.1,
+      "price": 129.57,
+      "entry_low": 126.61,
+      "entry_high": 133.46,
+      "gap_pct": 0.29,
+      "volume_premarket": 208597,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 129.19,
+        "open_today": 129.57,
+        "high_pm": 130.25,
+        "low_pm": 127.77
+      }
+    },
+    {
+      "symbol": "PLD",
+      "score": 25.6,
+      "price": 131.7,
+      "entry_low": 127.21,
+      "entry_high": 135.65,
+      "gap_pct": 1.46,
+      "volume_premarket": 2629100,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 129.81,
+        "open_today": 131.7,
+        "high_pm": 131.92,
+        "low_pm": 130.0
+      }
+    },
+    {
+      "symbol": "YUM",
+      "score": 25.4,
+      "price": 165.73,
+      "entry_low": 161.0,
+      "entry_high": 170.7,
+      "gap_pct": 0.88,
+      "volume_premarket": 1406300,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 164.29,
+        "open_today": 165.73,
+        "high_pm": 166.59,
+        "low_pm": 164.93
+      }
+    },
+    {
+      "symbol": "ZBH",
+      "score": 25.9,
+      "price": 106.03,
+      "entry_low": 101.64,
+      "entry_high": 109.21,
+      "gap_pct": 2.24,
+      "volume_premarket": 1376500,
+      "market_cap": 0,
+      "sector": "Unknown",
+      "source": "premarket",
+      "pm_metrics": {
+        "close_prev": 103.71,
+        "open_today": 106.03,
+        "high_pm": 106.03,
+        "low_pm": 104.43
+      }
+    }
+  ]
 }
